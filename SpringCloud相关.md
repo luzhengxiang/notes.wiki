@@ -7,3 +7,5 @@ Spring Cloud Security、
 Spring Cloud Commons、
 Spring Cloud Zookeeper、
 Spring Cloud CLI等项目。
+
+spring cloud feign 踩的坑
